@@ -1,0 +1,55 @@
+:root {
+  --blue: #0284c7;
+  --orange: #f97316;
+  --dark: #0c2d3f;
+  --light: #f0f9ff;
+  --text: #334155;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: Arial, Helvetica, sans-serif; color: var(--text); line-height: 1.6; }
+img { max-width: 100%; display: block; }
+.container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+section { padding: 55px 0; }
+h2 { color: var(--dark); font-size: 1.9rem; margin-bottom: 8px; }
+.sub { margin-bottom: 24px; }
+
+header { background: var(--dark); position: sticky; top: 0; z-index: 10; }
+nav { display: flex; justify-content: space-between; align-items: center; padding: 14px 0; }
+.logo { color: white; font-weight: bold; font-size: 1.3rem; text-decoration: none; }
+.logo span { color: var(--orange); }
+nav ul { list-style: none; display: flex; gap: 22px; }
+nav a { color: #bae6fd; text-decoration: none; }
+nav a:hover { color: white; }
+
+.hero {
+  background: url("hero.jpeg") center / cover;
+  color: white;
+  text-align: center;
+  padding: 130px 20px;
+  text-shadow: 0 2px 8px rgba(0,0,0,.35);       
+}
+.hero h1 { font-size: 2.8rem; margin-bottom: 12px; }
+.hero p { max-width: 520px; margin: 0 auto 24px; font-size: 1.15rem; }
+.btn { display: inline-block; background: var(--orange); color: white; padding: 12px 28px;
+       border-radius: 6px; text-decoration: none; border: none; font-size: 1rem; cursor: pointer; text-shadow: none; }
+.btn:hover { background: #ea580c; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+.card { border: 1px solid #e0f2fe; border-radius: 8px; overflow: hidden; background: white; transition: transform .2s; }
+.card:hover { transform: translateY(-5px); }
+.card div { padding: 16px; }
+.card h3 { color: var(--dark); }
+.price { color: var(--blue); font-weight: bold; margin-top: 6px; }
+
+.why { background: var(--light); }
+.why ul { list-style: none; display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-around; text-align: center; }
+.why strong { display: block; font-size: 2rem; color: var(--blue); }
+
+footer { background: var(--dark); color: #94a3b8; text-align: center; padding: 22px; }
+
+@media (max-width: 600px) {
+  nav { flex-direction: column; gap: 8px; }
+  .hero h1 { font-size: 2rem; }
+}
